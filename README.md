@@ -12,4 +12,5 @@
 | Stan Store                   | https://bit.ly/STANSTORE                                     |
 | ChipBot                      | https://bit.ly/CHIPBOT                                       |
 | WriteSonic                   | https://bit.ly/WRITESONICAPP                                 |
-| AIMiracle MAG                | https://aimiracle.ai                                         |
+| AIMiracle MAG                | https://aimiracle.ai                                         ||
+  Seb AI                       | https://sebaioffical.lovable.app                            |
